@@ -371,3 +371,38 @@ address {
     width: 36px;
     weight: 33px;
 }
+
+.cont-block2{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.88rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.85rem;
+
+}
+
+
+.cont-sobre{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.90rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-left: 7.5rem;
+
+}
+
+.cont-block3{
+   display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.88rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.85rem;
+
+}
