@@ -320,7 +320,7 @@ address {
   background-color: var(--color-bg-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  padding: 1.75rem;
+  padding: 2rem;
   transition: transform var(--transition-base), border-color var(--transition-base);
 }
 
@@ -372,15 +372,15 @@ address {
     weight: 33px;
 }
 
-.cont-block2{
-  display: inline-flex;
+.cont-block2 {
+  display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
+  width: 100%;
   padding: 0.88rem 1rem;
   border-radius: var(--radius-full);
   font-weight: 600;
-  font-size: 0.85rem;
-
+  font-size: 1rem;
 }
 
 
@@ -390,19 +390,98 @@ address {
   justify-content: center;
   padding: 0.90rem 1rem;
   border-radius: var(--radius-full);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 0.85rem;
   margin-left: 7.5rem;
 
 }
 
+
 .cont-block3{
-   display: inline-flex;
+  
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   padding: 0.88rem 1rem;
   border-radius: var(--radius-full);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 0.85rem;
+  
+}
 
+.contato{
+ 
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.88rem 12rem;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+ .contatobox{
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #111113;
+  border-radius: 8px;
+}
+.contatobox input,
+.contatobox textarea{
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 2px;
+  background-color: #ffffff;
+  color: #f9fafc;
+  border: 1px solid #ffffff;
+  border-radius: 1px;
+
+}
+.contatobox button{
+  width: 100%;
+  padding: 5px;
+  background-color: #00000000;
+  color: #ffffff;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.titulo{
+  color: #ffffff;
+  padding: 2px;
+  font-weight: bold;
+  border-radius: 3px;
+  margin-left: 4rem;
+}
+.frase{
+  color: #ffffff;
+  padding: 15px;
+  font-weight: bold;
+  border-radius: 2px;
+}
+
+.FormContato{
+  padding: 0.20px;
+  font-weight: bold;
+  border-radius: 0.30px;
+  width: 0.60px;
+}
+
+.imgGit{
+  width: 100px;
+  height: 100px;
+  margin-right: 130px;
+}
+
+.cont-block4 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 0.88rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 1rem;
 }
