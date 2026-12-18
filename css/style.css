@@ -369,7 +369,7 @@ address {
 
 .img{
     width: 36px;
-    weight: 33px;
+    height: 33px;
 }
 
 .cont-block2 {
@@ -393,22 +393,21 @@ address {
   border-radius: var(--radius-full);
   font-weight: 700;
   font-size: 0.85rem;
-  margin-left: 7.5rem;
+  margin-left: 4.5rem;
 
 }
 
 
 .cont-block3{
-  
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
+  width: 100%;
   padding: 0.88rem 1rem;
   border-radius: var(--radius-full);
   font-weight: 500;
   font-size: 1rem;
   height: 10rem;
-  
 }
 
 .contato{
@@ -484,12 +483,25 @@ address {
   width: 100%;
   padding: 0.88rem 1rem;
   border-radius: var(--radius-full);
-  font-weight: 600;
+  font-weight: 500;
   font-size: 1rem;
+  height: 10rem;
 }
+
 
 .imgGma{
   width: 100px;
   height: 100px;
-  margin-left: 4.5rem;
+  margin-left: 5rem;
+}
+
+.Classeprincipal{
+  display: flex;
+  
+}
+
+.imgLink{
+  width: 100px;
+  height: 100px;
+  margin-left: 5rem;
 }
